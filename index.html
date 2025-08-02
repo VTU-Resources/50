@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>18MAT41 Modules - Brilliant Students</title>
+  <style>
+    :root {
+      --bg: #003b1f;
+      --gold: #f4c06f;
+      --light-gold: #ffdfa1;
+      --text: #fdf6e3;
+      --card-bg: #004d29;
+      --shadow: rgba(0, 0, 0, 0.1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .logo {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      border: 3px solid var(--gold);
+      object-fit: cover;
+      box-shadow: 0 4px 12px var(--shadow);
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-size: 22px;
+      color: var(--light-gold);
+      margin-bottom: 5px;
+      text-align: center;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: #e4e4e4;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .module-list {
+      width: 100%;
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .module-card {
+      background: var(--card-bg);
+      padding: 14px 18px;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px var(--shadow);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: 0.2s ease;
+      cursor: pointer;
+      border-left: 4px solid var(--gold);
+    }
+
+    .module-card:hover {
+      background-color: #006640;
+      transform: scale(1.015);
+    }
+
+    .module-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--light-gold);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .arrow {
+      font-size: 18px;
+      color: var(--gold);
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 12px;
+      color: #ccc;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- LOGO IMAGE -->
+  <img src="1.png" alt="Brilliant Students Logo" class="logo" />
+
+  <h1>Subject Code: 18MAT41</h1>
+  <p class="subtitle">Complex Analysis, Probability and Statistical Methods – Modules</p>
+
+  <div class="module-list">
+    <div class="module-card" onclick="openModule(1)">
+      <div class="module-title"><span>📘</span> Module 1</div>
+      <div class="arrow">➔</div>
+    </div>
+    <div class="module-card" onclick="openModule(2)">
+      <div class="module-title"><span>📗</span> Module 2</div>
+      <div class="arrow">➔</div>
+    </div>
+    <div class="module-card" onclick="openModule(3)">
+      <div class="module-title"><span>📙</span> Module 3</div>
+      <div class="arrow">➔</div>
+    </div>
+    <div class="module-card" onclick="openModule(4)">
+      <div class="module-title"><span>📕</span> Module 4</div>
+      <div class="arrow">➔</div>
+    </div>
+    <div class="module-card" onclick="openModule(5)">
+      <div class="module-title"><span>📓</span> Module 5</div>
+      <div class="arrow">➔</div>
+    </div>
+  </div>
+
+  <footer>© 2025 Brilliant Students</footer>
+
+  <script>
+    function openModule(num) {
+      const links = {
+        1: "https://drive.google.com/file/d/1ZJaX6SeKt5ajNolU-3yg7-5Vi8UwtF2A/view?usp=drive_link",
+        2: "https://drive.google.com/file/d/1ZLQin6DH7O9dLu6el0TMQxUsFdSatvDB/view?usp=drive_link",
+        3: "https://drive.google.com/file/d/1ZS7bs2eNBakmp740445Kq_lxLpObv-jz/view?usp=drive_link",
+        4: "https://drive.google.com/file/d/1ZUI5KGJvaFeM6b0miFJf4AmCFKA5zp6n/view?usp=drive_link",
+        5: "https://drive.google.com/file/d/1Ze884e7rWDmfMuJiPQ9Bt5aFfuPLlIbc/view?usp=drive_link"
+      };
+      const link = links[num];
+      if (link) {
+        window.open(link, '_blank');
+      } else {
+        alert("Module link not available yet.");
+      }
+    }
+  </script>
+
+</body>
+</html>
